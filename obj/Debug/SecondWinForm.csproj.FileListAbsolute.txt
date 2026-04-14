@@ -1,0 +1,12 @@
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\bin\Debug\SecondWinForm.exe.config
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\bin\Debug\SecondWinForm.exe
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\bin\Debug\SecondWinForm.pdb
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\obj\Debug\SecondWinForm.csproj.AssemblyReference.cache
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\obj\Debug\SecondWinForm.csproj.SuggestedBindingRedirects.cache
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\obj\Debug\SecondWinForm.Form1.resources
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\obj\Debug\SecondWinForm.FrmPictureBox.resources
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\obj\Debug\SecondWinForm.Properties.Resources.resources
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\obj\Debug\SecondWinForm.csproj.GenerateResource.cache
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\obj\Debug\SecondWinForm.csproj.CoreCompileInputs.cache
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\obj\Debug\SecondWinForm.exe
+C:\Users\idris\source\repos\.NET exercice\SecondWinForm\obj\Debug\SecondWinForm.pdb
